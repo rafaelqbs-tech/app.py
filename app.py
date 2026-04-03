@@ -30,7 +30,7 @@ with st.sidebar:
     mes_sel = st.selectbox("SELECIONAR MÊS", MESES_LISTA)
     
     st.divider()
-    st.subheader("💰 ENTRADAS")
+    st.subheader(" ENTRADAS")
     with st.form("form_e", clear_on_submit=True):
         resp_e = st.selectbox("RESPONSÁVEL", ["Ana", "Rafael"])
         val_e = st.number_input("SALÁRIO (R$)", min_value=0.0, format="%.2f")
@@ -41,7 +41,7 @@ with st.sidebar:
             st.rerun()
 
     st.divider()
-    st.subheader("💸 DESPESAS")
+    st.subheader("DESPESAS")
     with st.form("form_d", clear_on_submit=True):
         user_d = st.selectbox("USUÁRIO", ["Ana", "Rafael", "Casa"])
         item_d = st.text_input("ITEM")
@@ -117,7 +117,7 @@ desenhar_coluna("CASA", "Casa", col_casa)
 st.divider()
 
 # WHATSAPP
-st.subheader("📱 RESUMO WHATSAPP")
+st.subheader("RESUMO WHATSAPP")
 d_ana = df_m[(df_m["Responsável"] == "Ana") & (df_m["Tipo"] == "Despesa")]["Valor"].sum()
 d_rafa = df_m[(df_m["Responsável"] == "Rafael") & (df_m["Tipo"] == "Despesa")]["Valor"].sum()
 d_casa = df_m[(df_m["Responsável"] == "Casa") & (df_m["Tipo"] == "Despesa")]["Valor"].sum()
